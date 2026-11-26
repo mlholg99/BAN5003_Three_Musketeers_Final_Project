@@ -1,11 +1,11 @@
-# BAN 6003 Final Project Option 1: Movies and Audience Ratings
+# BAN 5003 Final Project: Predicting a Movie's Chances for Success Using Movie Characteristics 
 
-**BAN 6003: Data Management and Analytics Integration**  
-**Final Project GitHub Template**
+**BAN 5003: Business Analytics & AI**  
+**Final Project**
+**Team: Three Musketeers + 1**
 
-This repository contains the project starter notebook, curated data files, environment files, and output folders for the Movies final project option.
-
-Detailed project instructions, milestone requirements, due dates, rubric, report guide, and presentation guide are provided in Canvas/LMS.
+*Project Summary*
+This project uses historical movie data to identify which movie characteristics are assoicated with a higher likelihood of financial success. Our team uses logistic regression to predict whether a movie will achieve high profitability, defined as earning a profit of at least twice its production budget. By analyzing characteristics such as production budget, primary genre, runtime, original language, popularity, and release season, we aim to provide the Vice President of Film Production and Development with Data-driven recommendations to support future production and funding decisions. Our model achieved a prescision of (XX%), meaning that (XX%) of the movies predicted to be highly profitable actual met our profitablility.
 
 ## Start Here
 
@@ -19,9 +19,9 @@ The notebook includes starter sections for:
 
 - loading the data
 - basic data profiling
-- Milestone 1
-- Milestone 2
-- Milestone 3
+- Stage 1
+- Stage 2
+- Stage 3
 - final interpretation, ethics, and recommendations
 
 The starter notebook is not a finished project. Replace placeholders, add your own code, explain your decisions, and build your own final report.
