@@ -5,7 +5,7 @@
 **Team: Three Musketeers + 1**
 
 *Project Summary*
-This project uses historical movie data to identify which movie characteristics are assoicated with a higher likelihood of financial success. Our team uses logistic regression to predict whether a movie will achieve high profitability, defined as earning a profit of at least twice its production budget. By analyzing characteristics such as production budget, primary genre, runtime, original language, popularity, and release season, we aim to provide the Vice President of Film Production and Development with Data-driven recommendations to support future production and funding decisions. Our model achieved a prescision of (XX%), meaning that (XX%) of the movies predicted to be highly profitable actual met our profitablility.
+This project uses historical movie data to identify which movie characteristics are assoicated with a higher likelihood of financial success. Our team uses logistic regression to predict whether a movie will achieve high profitability, defined as earning a profit of at least twice its production budget. By analyzing characteristics such as production budget, primary genre, runtime, original language, popularity, and release season, we aim to provide the Vice President of Film Production and Development with Data-driven recommendations to support future production and funding decisions. Our model achieved a prescision of (66%), meaning that (66%) of the movies predicted to be highly profitable actually met our profitablility.
 
 ## Start Here
 
@@ -66,6 +66,16 @@ Use the existing folders:
 - `data/`: provided data files
 - `outputs/`: final ABT, data dictionary, model metrics, or exported outputs
 - `reports/`: HTML report or other final report files
+
+## Reproducibility
+
+To ensure consistent and reproducible results throughout the project:
+
+- A random see of 42 is established using .np.RANDOM.SEED(42)
+- random_state=42 is used for randomized modeling operations where applicable.
+- Relative file paths are used throughout the analysis.
+- Python dependencies and their exact versions are documented in requirements.txt, generated using pip freeze.
+- Raw data files larger than 50 MB are excluded from the repository using .gitignore
 
 ## Final Submission
 
