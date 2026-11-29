@@ -5,7 +5,7 @@
 **Team: Three Musketeers + 1**
 
 *Project Summary*
-This project uses historical movie data to identify which movie characteristics are assoicated with a higher likelihood of financial success. Our team uses logistic regression to predict whether a movie will achieve high profitability, defined as earning a profit of at least twice its production budget. By analyzing characteristics such as production budget, primary genre, runtime, original language, popularity, and release season, we aim to provide the Vice President of Film Production and Development with Data-driven recommendations to support future production and funding decisions. Our model achieved a prescision of (66%), meaning that (66%) of the movies predicted to be highly profitable actually met our profitablility.
+This project uses historical movie data to identify which movie characteristics are associated with a higher likelihood of financial success. Our team uses logistic regression to predict whether a movie will achieve high profitability, defined as earning a profit of at least twice its production budget. By analyzing characteristics such as production budget, primary genre, runtime, original language, popularity, and release season, we aim to provide the Vice President of Film Production and Development with Data-driven recommendations to support future production and funding decisions. Our model achieved a precision of (66%), meaning that (66%) of the movies predicted to be highly profitable actually met our profitability threshold.
 
 ## Start Here
 
