@@ -5,7 +5,7 @@
 **Team: Three Musketeers + 1**
 
 *Project Summary*
-This project uses historical movie data to identify which movie characteristics are assoicated with a higher likelihood of financial success. Our team uses logistic regression to predict whether a movie will achieve high profitability, defined as earning a profit of at least twice its production budget. By analyzing characteristics such as production budget, primary genre, runtime, original language, popularity, and release season, we aim to provide the Vice President of Film Production and Development with Data-driven recommendations to support future production and funding decisions. Our model achieved a prescision of (66%), meaning that (66%) of the movies predicted to be highly profitable actually met our profitablility.
+This project uses historical movie data to identify which movie characteristics are associated with a higher likelihood of financial success. Our team uses logistic regression to predict whether a movie will achieve high profitability, defined as earning a profit of at least twice its production budget. By analyzing characteristics such as production budget, primary genre, runtime, original language, popularity, and release season, we aim to provide the Vice President of Film Production and Development with data-driven recommendations to support future production and funding decisions. Our model achieved a precision of (66%), meaning that (66%) of the movies predicted to be highly profitable actually met our profitability threshold.
 
 ## Start Here
 
@@ -71,7 +71,7 @@ Use the existing folders:
 
 To ensure consistent and reproducible results throughout the project:
 
-- A random see of 42 is established using .np.RANDOM.SEED(42)
+- A random seed of 42 is established using np.random.seed(42)
 - random_state=42 is used for randomized modeling operations where applicable.
 - Relative file paths are used throughout the analysis.
 - Python dependencies and their exact versions are documented in requirements.txt, generated using pip freeze.
