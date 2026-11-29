@@ -1,27 +1,24 @@
 # BAN 5003 Final Project: Predicting a Movie's Chances for Success Using Movie Characteristics 
 
 **BAN 5003: Business Analytics & AI**  
-**Final Project**
+**Final Project**  
 **Team: Three Musketeers + 1**
 
-*Project Summary*
-This project uses historical movie data to identify which movie characteristics are associated with a higher likelihood of financial success. Our team uses logistic regression to predict whether a movie will achieve high profitability, defined as earning a profit of at least twice its production budget. By analyzing characteristics such as production budget, primary genre, runtime, original language, popularity, and release season, we aim to provide the Vice President of Film Production and Development with Data-driven recommendations to support future production and funding decisions. Our model achieved a precision of (66%), meaning that (66%) of the movies predicted to be highly profitable actually met our profitability threshold.
+## Project Summary
+This project uses historical movie data to identify which movie characteristics are associated with a higher likelihood of financial success. Our team uses logistic regression to predict whether a movie will achieve high profitability, defined as earning a profit of at least twice its production budget. By analyzing characteristics such as production budget, primary genre, runtime, original language, popularity, and release season, we aim to provide the Vice President of Film Production and Development with data-driven recommendations to support future production and funding decisions. Our model achieved a precision of 66%, meaning that 66% of the movies predicted to be highly profitable actually met our profitability threshold.
 
 ## Start Here
 
 All data exploration, cleaning, and baseline modeling can be found in the starter notebook:
 
-Open:
+**Starter Notebook:** [`notebooks/movies_project_starter.ipynb`](notebooks/movies_project_starter.ipynb)
 
-```bash
-**Starter Notebook:** [`notebooks/movies_project_starter.ipynb`] (notebooks/movies_project_starter.ipynb)
-```
 ### How to Run
 1. Install the required dependencies:
 ```bash
 pip install -r requirements.txt
 ```
-2. Open [`notebooks/movies_project_starter.ipynb`] (notebooks/movies_project_starter.ipynb) in VS Code.
+2. Open [`notebooks/movies_project_starter.ipynb`](notebooks/movies_project_starter.ipynb) in VS Code.
 3. Run all cells from top to bottom (random seed is fixed at `42` for reproducibility).
 
 The notebook includes starter sections for:
