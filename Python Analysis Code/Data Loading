@@ -1,1 +1,15 @@
 
+import duckdb
+
+conn = duckdb.connect()
+
+sql_file = project_root / "sql" / "movie_data.sql"
+movie_query = sql_file.read_text()
+
+movie_df = conn.execute(movie_query).df()
+
+movie_df.head()
+
+print("Dataset shape:", movie_df.shape)
+
+print("Columns:", movie_df.columns.tolist())
