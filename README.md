@@ -36,27 +36,25 @@ The starter notebook is not a finished project. Replace placeholders, add your o
 
 The curated CSV files are in:
 
-```bash
-data/
-```
+[`data/`](data/)
 
 This option uses movie metadata, user ratings, links, credits, and keywords. A common final ABT is one row per movie.
 
-Important: `ratings.csv` is rating-event-level, not movie-level. Aggregate ratings by `movieId` before merging ratings into a movie-level ABT.
+> **Important:** `ratings.csv` is rating-event-level, not movie-level. Aggregate ratings by `movieId` before merging ratings into a movie-level ABT.
 
-See `data/README.md` for row meaning, expected keys, and join guidance for each file.
+See [`data/README.md`](data/README.md) for row meanings, expected keys, and join guidance for each file.
 
 ## Working Environment
 
-Recommended path:
+**Recommended path:**
 
 1. Create your own repository from this template.
 2. Open the repository in GitHub Codespaces.
 3. Wait for dependencies to install automatically.
-4. Open the starter notebook.
+4. Open [notebooks/movies_project_starter.ipynb](notebooks/movies_project_starter.ipynb).
 5. Run cells from top to bottom.
 
-Local path:
+**Local path:**
 
 ```bash
 conda activate base
@@ -77,11 +75,11 @@ Use the existing folders:
 
 To ensure consistent and reproducible results throughout the project:
 
-- A random seed of 42 is established using np.random.seed(42)
-- random_state=42 is used for randomized modeling operations where applicable.
+- A random seed of `42` is established using `np.random.seed(42)`. 
+- `random_state=42` is used for randomized modeling operations where applicable.
 - Relative file paths are used throughout the analysis.
-- Python dependencies and their exact versions are documented in requirements.txt, generated using pip freeze.
-- Raw data files larger than 50 MB are excluded from the repository using .gitignore
+- Python dependencies and their exact versions are documented in `requirements.txt`, generated using `pip freeze`.
+- Raw data files larger than 50 MB are excluded from the repository using `.gitignore`.
 
 ## Final Submission
 
@@ -89,11 +87,11 @@ Submit your GitHub repository link through Canvas.
 
 Your final repository should include:
 
-- final notebook `.ipynb`
+- final notebook [movies_project_starter.ipynb](notebooks/movies_project_starter.ipynb)
 - HTML report exported from the notebook
 - final ABT, if required
 - data dictionary
 - model metrics or structured analysis outputs
 - presentation or recording, according to Canvas instructions
 
-If your repository is private, make sure the instructor has access before submitting the link.
+> **Note:** If your repository is private, make sure the instructor has access before submitting the link.
