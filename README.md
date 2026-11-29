@@ -64,7 +64,7 @@ Use the existing folders:
 
 - `notebooks/`: your project notebook
 - `data/`: provided data files
-- `outputs/`: final ABT, data dictionary, model metrics, or exported outputs
+- `outputs/`: charts, tables, model scores
 - `reports/`: HTML report or other final report files
 
 ## Reproducibility
@@ -72,6 +72,7 @@ Use the existing folders:
 To ensure consistent and reproducible results throughout the project:
 
 - A random seed of 42 is established using np.random.seed(42)
+- A random see of 42 is established using .np.random.seed(42)
 - random_state=42 is used for randomized modeling operations where applicable.
 - Relative file paths are used throughout the analysis.
 - Python dependencies and their exact versions are documented in requirements.txt, generated using pip freeze.
