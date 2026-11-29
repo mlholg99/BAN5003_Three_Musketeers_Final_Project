@@ -1,0 +1,22 @@
+
+y = movie_df["high_profit"]
+
+X = movie_df[
+  [
+    "budget",
+    "runtime",
+    "primary_genre",
+    "original_language",
+    "popularity",
+    "release_season"
+  ]
+]
+
+print("Predictor shape:", X.shape)
+print("Target shape:", y.shape)
+
+print("\nHigh-profit distribution:")
+print(y.value_counts())
+
+print("\nHigh-profit percentage:")
+print((y.value_counts(normalize = True) * 100).round(2))
