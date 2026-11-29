@@ -64,7 +64,7 @@ Use the existing folders:
 
 - `notebooks/`: your project notebook
 - `data/`: provided data files
-- `outputs/`: final ABT, data dictionary, model metrics, or exported outputs
+- `outputs/`: charts, tables, model scores
 - `reports/`: HTML report or other final report files
 
 ## Reproducibility
