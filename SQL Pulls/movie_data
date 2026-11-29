@@ -21,7 +21,7 @@ SELECT
         WHEN extract(month from try_cast(release_date as date)) in (3, 4, 5) then 'Spring'
         WHEN extract(month from try_cast(release_date as date)) in (6, 7, 8) then 'Summer'
         WHEN extract(month from try_cast(release_date as date)) in (9, 10, 11) then 'Fall'
-        ELSE is null
+        ELSE null
     END AS release_season,
     original_language,
     popularity
