@@ -18,28 +18,20 @@ from sklearn.metrics import (
   roc_auc_score
 )
 
+from pathlib import Path
+
 np.random.seed(42)
 random.seed(42)
 
 random_state = 42
 
-X_train, X_test, y_train, y_test = train_test_split(
-  X,
-  y,
-  test_size = 0.20,
-  random_state = 42,
-  stratify = y
-)
-
-from pathlib import Path
-
-project_root = path.cwd().parent if path.cwd().name =="notebooks" else path.cwd()
+project_root = Path.cwd().parent if Path.cwd().name =="notebooks" else Path.cwd()
 
 output_dir = project_root / "outputs"
 chart_dir = output_dir / "charts"
 
 output_dir.mkdir(exist_ok = True)
-Chart_dir.mkdir(exist_ok = True)
+chart_dir.mkdir(exist_ok = True)
 
 print("Project directory:", project_root)
 print("Output directory:", output_dir)
