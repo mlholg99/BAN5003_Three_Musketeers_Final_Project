@@ -2,9 +2,9 @@
 
 SELECT
     COUNT(*) AS total_released_movies,
-    SUM(CASE WHEN budget IS NULL OR budget = 0
+    SUM(CASE WHEN budget IS NULL OR budget <= 0
         THEN 1 ELSE 0 END) AS missing_budget,
-    SUM(CASE WHEN revenue IS NULL OR revenue = 0
+    SUM(CASE WHEN revenue IS NULL OR revenue <= 0
         THEN 1 ELSE 0 END) AS missing_revenue,
     SUM(CASE WHEN runtime IS NULL OR runtime <= 0
         THEN 1 ELSE 0 END) AS invalid_runtime,

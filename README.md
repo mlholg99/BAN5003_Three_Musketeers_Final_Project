@@ -5,7 +5,7 @@
 **Team: Three Musketeers + 1**
 
 ## Project Summary
-This project uses historical movie data to identify which movie characteristics are associated with a higher likelihood of financial success. Our team uses logistic regression to predict whether a movie will achieve high profitability, defined as earning a profit of at least twice its production budget. By analyzing characteristics such as production budget, primary genre, runtime, original language, popularity, and release season, we aim to provide the Vice President of Film Production and Development with data-driven recommendations to support future production and funding decisions. Our model achieved a precision of 66%, meaning that 66% of the movies predicted to be highly profitable actually met our profitability threshold.
+This project uses historical movie data to identify which movie characteristics are associated with a higher likelihood of financial success. Our team uses logistic regression to predict whether a movie will achieve high profitability, defined as earning a profit of at least twice its production budget. By analyzing characteristics such as production budget, primary genre, runtime, original language, popularity, and release season, we aim to provide the Vice President of Film Production and Development with data-driven recommendations to support future production and funding decisions. Our model achieved a precision of 99.31%, meaning that 288 of the 290 movies predicted to be highly profitable actually met our profitability threshold.
 
 ## Start Here
 
@@ -16,6 +16,8 @@ All data exploration, cleaning, and baseline modeling can be found in the starte
 ### How to Run
 1. Install the required dependencies:
 ```bash
+python -m venv .venv
+.venv\Scripts\activate
 pip install -r requirements.txt
 ```
 2. Open [`notebooks/movies_project_starter.ipynb`](notebooks/movies_project_starter.ipynb) in VS Code.
@@ -44,6 +46,22 @@ This option uses movie metadata, user ratings, links, credits, and keywords. A c
 
 See [`data/README.md`](data/README.md) for row meanings, expected keys, and join guidance for each file.
 
+### Row Counts
+
+After applying the SQL filtering and data quality requirements the final modeling dataset contains:
+- Total released movies before filtering: 9,061
+- Total movies after filtering: 3,845
+- Highly profitiable movies: 1,576
+- Other movies: 2,269
+
+## Run Analysis
+
+1. Open the reporitory in VS Code.
+2. Select the Python environment containing the installed dependencies.
+3. Open 'notebooks/movies_project_starter.ipynb'
+4. Restart kernel and run all cells from top to bottom.
+5. Review the generated tables, visualizations, and model results in the notebook and outputs folder.
+
 ## Working Environment
 
 **Recommended path:**
@@ -70,6 +88,8 @@ Use the existing folders:
 - `data/`: provided data files
 - `outputs/`: charts, tables, model scores
 - `reports/`: HTML report or other final report files
+- `ai/prompts/`: Ai prompts, responses, and edits.
+- `requirements.txt`: Required python dependencies
 
 ## Reproducibility
 
@@ -80,6 +100,11 @@ To ensure consistent and reproducible results throughout the project:
 - Relative file paths are used throughout the analysis.
 - Python dependencies and their exact versions are documented in `requirements.txt`, generated using `pip freeze`.
 - Raw data files larger than 50 MB are excluded from the repository using `.gitignore`.
+
+## Where Results Live:
+
+The results of this project can be found in the `notebooks/` and `outputs/` folders.
+
 
 ## Final Submission
 
