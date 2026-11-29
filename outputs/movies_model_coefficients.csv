@@ -1,0 +1,20 @@
+feature,coefficient,odds_ratio
+revenue,14.6446,2291325.726072
+budget,-10.5849,2.5e-05
+primary_genre_Fantasy,-0.4924,0.611186
+primary_genre_Other,0.4646,1.591365
+popularity,0.4142,1.513105
+primary_genre_Science Fiction,0.323,1.381244
+primary_genre_Horror,0.2822,1.326099
+release_season_Winter,0.1674,1.182273
+primary_genre_Thriller,-0.1554,0.856083
+primary_genre_Animation,-0.1538,0.857463
+release_season_Spring,0.1498,1.161591
+release_season_Summer,0.1189,1.12631
+primary_genre_Drama,0.1049,1.110636
+primary_genre_Romance,0.1016,1.106925
+primary_genre_Crime,-0.0316,0.968901
+primary_genre_Comedy,0.0293,1.029713
+original_language_en,0.0217,1.021905
+primary_genre_Adventure,-0.007,0.993067
+runtime,-0.0033,0.996687

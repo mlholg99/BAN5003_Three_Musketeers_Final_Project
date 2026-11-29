@@ -1,0 +1,13 @@
+column,data_type,description,source
+movieId,int64,Unique movie identifier (one row per movie),movies_metadata.csv
+title,str,Movie title,movies_metadata.csv
+budget,int64,Production budget in USD (only movies with budget > 0),movies_metadata.csv
+revenue,float64,Worldwide revenue in USD (only movies with revenue > 0),movies_metadata.csv
+profit,float64,"revenue - budget, in USD",Derived in SQL
+high_profit,int32,"Target: 1 if profit is at least 2x budget, otherwise 0",Derived in SQL
+runtime,float64,Runtime in minutes (only movies with runtime > 0),movies_metadata.csv
+primary_genre,str,Primary (first-listed) genre of the movie,movies_metadata.csv
+release_date,str,Release date (YYYY-MM-DD),movies_metadata.csv
+release_season,str,"Winter (Dec-Feb), Spring (Mar-May), Summer (Jun-Aug) or Fall (Sep-Nov), from the release month",Derived in SQL
+original_language,str,Original language code (ISO 639-1),movies_metadata.csv
+popularity,float64,Popularity score from the source data,movies_metadata.csv

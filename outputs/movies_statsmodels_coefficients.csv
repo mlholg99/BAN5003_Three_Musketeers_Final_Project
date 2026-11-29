@@ -1,0 +1,38 @@
+model,feature,coefficient,std_err,p_value,odds_ratio,fit_status
+Without revenue,const,-0.8376,0.2217,0.0002,0.432744,ok
+Without revenue,budget,-0.5561,0.0544,0.0,0.573448,ok
+Without revenue,runtime,0.1493,0.0443,0.0008,1.161015,ok
+Without revenue,popularity,1.7946,0.134,0.0,6.016955,ok
+Without revenue,primary_genre_Adventure,0.289,0.165,0.0798,1.335054,ok
+Without revenue,primary_genre_Animation,1.0367,0.2555,0.0,2.819855,ok
+Without revenue,primary_genre_Comedy,0.4077,0.1308,0.0018,1.503406,ok
+Without revenue,primary_genre_Crime,0.0482,0.2013,0.8108,1.049378,ok
+Without revenue,primary_genre_Drama,0.1862,0.1309,0.1549,1.204721,ok
+Without revenue,primary_genre_Fantasy,-0.0089,0.2524,0.9718,0.991124,ok
+Without revenue,primary_genre_Horror,0.8676,0.1867,0.0,2.38107,ok
+Without revenue,primary_genre_Other,0.5203,0.1955,0.0078,1.682495,ok
+Without revenue,primary_genre_Romance,0.4402,0.2802,0.1163,1.552956,ok
+Without revenue,primary_genre_Science Fiction,0.2833,0.269,0.2922,1.327495,ok
+Without revenue,primary_genre_Thriller,0.0743,0.229,0.7455,1.077169,ok
+Without revenue,original_language_en,0.0392,0.1945,0.8404,1.039937,ok
+Without revenue,release_season_Spring,0.2286,0.1126,0.0424,1.256807,ok
+Without revenue,release_season_Summer,0.3234,0.1069,0.0025,1.38188,ok
+Without revenue,release_season_Winter,0.268,0.1093,0.0142,1.307389,ok
+"Pre-release only (no revenue, no popularity)",const,-0.8946,0.2146,0.0,0.408771,ok
+"Pre-release only (no revenue, no popularity)",budget,-0.2425,0.0455,0.0,0.784662,ok
+"Pre-release only (no revenue, no popularity)",runtime,0.2381,0.0421,0.0,1.268883,ok
+"Pre-release only (no revenue, no popularity)",primary_genre_Adventure,0.3479,0.1562,0.0259,1.416044,ok
+"Pre-release only (no revenue, no popularity)",primary_genre_Animation,1.1354,0.2445,0.0,3.112306,ok
+"Pre-release only (no revenue, no popularity)",primary_genre_Comedy,0.2859,0.1257,0.0229,1.330928,ok
+"Pre-release only (no revenue, no popularity)",primary_genre_Crime,0.0432,0.1935,0.8234,1.044122,ok
+"Pre-release only (no revenue, no popularity)",primary_genre_Drama,0.1048,0.1257,0.4045,1.11044,ok
+"Pre-release only (no revenue, no popularity)",primary_genre_Fantasy,0.1189,0.2405,0.6209,1.126289,ok
+"Pre-release only (no revenue, no popularity)",primary_genre_Horror,0.9988,0.1802,0.0,2.714898,ok
+"Pre-release only (no revenue, no popularity)",primary_genre_Other,0.5082,0.1869,0.0065,1.662298,ok
+"Pre-release only (no revenue, no popularity)",primary_genre_Romance,0.3925,0.2722,0.1494,1.480681,ok
+"Pre-release only (no revenue, no popularity)",primary_genre_Science Fiction,0.5449,0.2512,0.0301,1.724515,ok
+"Pre-release only (no revenue, no popularity)",primary_genre_Thriller,0.1728,0.2186,0.4291,1.188681,ok
+"Pre-release only (no revenue, no popularity)",original_language_en,0.0708,0.1888,0.7079,1.073331,ok
+"Pre-release only (no revenue, no popularity)",release_season_Spring,0.2242,0.1081,0.0382,1.251306,ok
+"Pre-release only (no revenue, no popularity)",release_season_Summer,0.3388,0.1027,0.001,1.403275,ok
+"Pre-release only (no revenue, no popularity)",release_season_Winter,0.2072,0.1053,0.0492,1.230167,ok

@@ -1,0 +1,16 @@
+model,fold,precision,recall,roc_auc
+Proposal model (7 predictors),1,0.9781,0.8814,0.9937
+Proposal model (7 predictors),2,0.9832,0.9286,0.9969
+Proposal model (7 predictors),3,0.9705,0.9127,0.9941
+Proposal model (7 predictors),4,0.9791,0.9286,0.9973
+Proposal model (7 predictors),5,0.9957,0.9127,0.9967
+Without revenue,1,0.6149,0.3913,0.6622
+Without revenue,2,0.6691,0.369,0.7373
+Without revenue,3,0.6178,0.3849,0.6612
+Without revenue,4,0.6571,0.3651,0.6844
+Without revenue,5,0.5915,0.3849,0.6744
+"Pre-release only (no revenue, no popularity)",1,0.5465,0.1858,0.5907
+"Pre-release only (no revenue, no popularity)",2,0.5253,0.2063,0.5822
+"Pre-release only (no revenue, no popularity)",3,0.581,0.2421,0.5733
+"Pre-release only (no revenue, no popularity)",4,0.6296,0.2024,0.6106
+"Pre-release only (no revenue, no popularity)",5,0.4896,0.1865,0.5778

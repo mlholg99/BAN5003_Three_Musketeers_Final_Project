@@ -1,0 +1,4 @@
+model,predictors,accuracy,precision,recall,f1,roc_auc
+Proposal model (7 predictors),"budget, revenue, runtime, popularity, primary_genre, original_language, release_season",0.9623,0.9931,0.9143,0.9521,0.996
+Without revenue,"budget, runtime, popularity, primary_genre, original_language, release_season",0.6528,0.62,0.3937,0.4816,0.7042
+"Pre-release only (no revenue, no popularity)","budget, runtime, primary_genre, original_language, release_season",0.5852,0.4841,0.1937,0.2766,0.5975
