@@ -9,11 +9,20 @@ This project uses historical movie data to identify which movie characteristics 
 
 ## Start Here
 
+All data exploration, cleaning, and baseline modeling can be found in the starter notebook:
+
 Open:
 
 ```bash
-notebooks/movies_project_starter.ipynb
+* **Starter Notebook:** ['notebooks/movies_project_starter.ipynb'] (notebooks/movies_project_starter.ipynb)
 ```
+### How to Run
+1. Install the required dependencies:
+```bash
+pip install -r requirements.txt
+```
+2. Open [`notebooks/movies_project_starter.ipynb`] (notebooks/movies_project_starter.ipynb) in VS Code.
+3. Run all cells from top to bottom (random seed is fixed at `42` for reproducibility).
 
 The notebook includes starter sections for:
 
