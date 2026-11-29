@@ -82,14 +82,105 @@ OUTPUT FORMAT
 
 ## 1a. Our Findings (written by the team before using AI)
 
-> TODO: paste the team's bullet-point findings here too, so the grader can see that the reasoning came from us and the AI only drafted the wording.
+> Can you compare our github(instserted the link) link to the rubric for stage 2? Please do not provide answers.
 
 ---
 
 ## 2. Response (paste unedited)
 
 ```text
-TODO: paste ChatGPT's full response here exactly as returned, before any edits.
+TODO:
+Grading Criteria
+
+Reproducibility: 30%
+
+Analytical correctness: 25%
+
+AI component quality: 20%
+
+README quality: 15%
+
+Distributed Git history: 10%
+
+Areas to Review
+
+1. Repository Structure and Reproducibility
+
+Required folders and files
+
+Pinned dependency versions
+
+Random seed documentation and consistency
+
+Relative file paths
+
+Ability to reproduce results from a fresh clone
+
+2. README
+
+Project title and summary
+
+Installation instructions
+
+Data loading instructions and row counts
+
+Instructions for running the analysis
+
+Location of results and outputs
+
+Consistency with notebook results
+
+3. SQL Queries
+
+Separate SQL files committed to GitHub
+
+SQL execution through Python
+
+Correct filtering and calculations
+
+Consistent row counts
+
+4. Python Analysis
+
+Data cleaning and preparation
+
+Unit of analysis and target definition
+
+Model selection and evaluation
+
+Potential data leakage
+
+Interpretation of results
+
+Exported tables, charts, ABT, and data dictionary
+
+5. AI Component
+
+Text input and output
+
+Five-part structured prompt
+
+Refuse-if constraint
+
+Original prompt and complete AI response
+
+Team edits
+
+Model name and date
+
+6. Git History
+
+Public repository accessibility
+
+Contributions from all team members
+
+Distributed commits throughout Week 15
+
+Descriptive commit messages
+
+Final Evaluation
+
+Identify which requirements are met, need improvement, are missing, or require further verification. Provide an estimated grade using the rubric's assigned weights and a prioritized checklist of any necessary improvements before submission. Do not assume requirements are satisfied if they cannot be verified.
 ```
 
 ---
@@ -98,7 +189,13 @@ TODO: paste ChatGPT's full response here exactly as returned, before any edits.
 
 **Final version used in the deliverable:**
 
-> TODO: paste the edited paragraph that goes into the deck / executive summary.
+> TODO:
+>   - Repository Structure and Reproducibility: I double checked that all the files and folders were present and pinned as needed. Checked the random seed and relative file.
+>   - ReadMe: Corrected the missing information to match what was discovered in the notebook. Add the row counts. Add instructions for the analysis, locations for the results and outputs.
+>   - SQL Queries: Corrected the few lines I was unsure about and ensured the row counts remained consitent.
+>   - Python Analysis: Adjusted the coding for the seed so it flows seamlessly.
+>   - AI Component: Added this and put summaries to what was adjusted.
+>   - Git History: We all contributed and assisted each other throughout this project, mainly through ideas discussions, and much much inspection of the written text to ensure everything flowed. 
 
 **What we changed and why:**
 
