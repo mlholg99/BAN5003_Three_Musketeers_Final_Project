@@ -14,7 +14,7 @@ All data exploration, cleaning, and baseline modeling can be found in the starte
 Open:
 
 ```bash
-* **Starter Notebook:** ['notebooks/movies_project_starter.ipynb'] (notebooks/movies_project_starter.ipynb)
+**Starter Notebook:** ['notebooks/movies_project_starter.ipynb'] (notebooks/movies_project_starter.ipynb)
 ```
 ### How to Run
 1. Install the required dependencies:
