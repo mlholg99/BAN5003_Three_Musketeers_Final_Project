@@ -1,0 +1,11 @@
+
+print("Dataset shape:", movie_df.shape)
+
+print("\nColumn names:")
+print(movie_df.columns.tolist())
+
+movie_df.head()
+
+movie_df.info()
+movie_df.isnull().sum()
+movie_df.describe()
