@@ -71,7 +71,7 @@ Use the existing folders:
 
 To ensure consistent and reproducible results throughout the project:
 
-- A random see of 42 is established using .np.random.seed(42)
+- A random seed of 42 is established using np.random.seed(42)
 - random_state=42 is used for randomized modeling operations where applicable.
 - Relative file paths are used throughout the analysis.
 - Python dependencies and their exact versions are documented in requirements.txt, generated using pip freeze.
