@@ -8,4 +8,5 @@ movie_df.head()
 
 movie_df.info()
 movie_df.isnull().sum()
+
 movie_df.describe()
