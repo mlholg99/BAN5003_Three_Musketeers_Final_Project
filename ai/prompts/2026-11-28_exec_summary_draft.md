@@ -3,9 +3,9 @@
 | Field | Value |
 |---|---|
 | **Model** | ChatGPT, free tier |
-| **Date run** | TODO: YYYY-MM-DD (rename this file to match) |
-| **Run by** | TODO: name |
-| **Reviewed by** | TODO: name(s) |
+| **Date run** | 2026-12-01 |
+| **Run by** | Joe  |
+| **Reviewed by** | Meagan  |
 | **Purpose** | Draft a plain-language summary paragraph for the VP of Film Production and Development from the team's own findings and our model output |
 | **Input** | (1) The team's key findings and recommendation, written by us as bullet points; (2) the coefficient/odds-ratio table and test-set metrics produced by our Python notebook |
 | **Output** | Text only: a first-draft summary paragraph. The AI does not produce, calculate or change any numbers, and does not add findings or recommendations of its own. |
@@ -74,9 +74,9 @@ OUR FINDINGS
   "high profit" is defined and is only known after a film is released, so
   this near-perfect result does not show we can forecast a film's success.
 
-- Before release, without revenue: precision is 62.00% and recall is
-  39.37%. Without revenue and popularity: precision is 48.41% and recall is
-  19.37%.
+- Without revenue: precision is 62.00% and recall is 39.37%. Without
+  revenue and popularity (also only known after a film is released):
+  precision is 48.41% and recall is 19.37%.
 
 - Characteristics linked to a HIGHER chance of high profit (without
   revenue): popularity (odds ratio 6.02 per standard deviation); Animation
@@ -95,8 +95,9 @@ OUR FINDINGS
 
 - Our recommendation for the VP: use the model as a screening aid to decide
   which projects deserve a closer look, not as the only basis for funding.
-  Before release it is right about 62.00% of the time when it flags a
-  project and finds only 39.37% of the highly profitable ones, so combine it
+  For projects not yet released, only the version without revenue and
+  popularity applies: it is right about 48.41% of the time when it flags a
+  project and finds only 19.37% of the highly profitable ones, so combine it
   with the team's judgment.
 
 TASK
@@ -132,8 +133,6 @@ OUTPUT FORMAT
 
 ## 1a. Our Findings (written by the team before using AI)
 
-> Can you compare our github(instserted the link) link to the rubric for stage 2? Please do not provide answers.
-
 The findings pasted into the prompt above, kept here so reviewers can see what the team wrote before the AI was used.
 
 - Reliability (all seven proposal characteristics): precision 99.31% (288 of 290), recall 91.43%. Revenue is part of how "high profit" is defined and is only known after release, so this does not show forecasting ability.
@@ -142,12 +141,72 @@ The findings pasted into the prompt above, kept here so reviewers can see what t
 - Lower chance: larger budget 0.57, likely because the target is a multiple of budget.
 - Recommendation: use the model as a screening aid for which projects get a closer look, not as the only basis for funding.
 
+
 ---
 
 ## 2. Response (paste unedited)
 
 ```text
-TODO:
+A model using all seven proposed characteristics appeared highly accurate, correctly identifying 288 of the 290 movies it flagged as highly profitable (99.31%) and finding 91.43% of highly profitable movies. However, because revenue is part of the profit measure and is only known after release, this result does not demonstrate an ability to predict success beforehand. Without revenue, accuracy drops: the model is right 62.00% of the time when flagging movies and identifies 39.37% of highly profitable ones. Removing popularity as well reduces these figures to 48.41% and 19.37%, respectively. Without revenue, higher profitability is associated with greater popularity, Animation, Horror and Comedy genres, Spring, Summer and Winter releases, and longer runtimes. Larger budgets are associated with lower profitability. English-language status and most other genres show no clear relationship with profitability. We recommend using the model to screen projects for further review, alongside the team's judgment, rather than as the sole basis for funding decisions.
+
+NUMBERS USED: 7, 288, 290, 99.31%, 91.43%, 62.00%, 39.37%, 48.41%, 19.37%, 6.02, 2.82, 2.38, 1.50, 1.26, 1.38, 1.31, 1.16, 0.57, 1.04.
+
+QUESTIONS FOR THE TEAM: None
+```
+
+---
+
+## 3. Our Edits
+
+> With all seven proposed characteristics, the model was right on 288 of the 290 movies it flagged as highly profitable (99.31% precision) and found 91.43% of all highly profitable movies. However, because revenue is part of the profit measure and is only known after release, this result does not show an ability to predict success beforehand. Without revenue, the model is right 62.00% of the time when it flags a movie and finds 39.37% of the highly profitable ones. Removing popularity as well, which is also only known after release, lowers these figures to 48.41% and 19.37%. Without revenue, higher profitability is associated with greater popularity, longer runtimes, Animation, Horror and Comedy films (compared with Action), and Spring, Summer or Winter releases (compared with Fall). Larger budgets are associated with lower profitability. English-language status and most other genres show no clear relationship. We recommend using the model to screen projects for further review, alongside the team's judgment, rather than as the sole basis for funding. For unreleased projects, only the version without revenue and popularity applies, so its flags are a shortlist.
+
+**NUMBERS USED :** 288, 290, 99.31%, 91.43%, 62.00%, 39.37%, 48.41%, 19.37%.
+
+**What we changed and why:**
+
+| # | Change | Reason |
+|---|---|---|
+| 1 | Replaced "appeared highly accurate" with "the model was right on 288 of the 290 movies it flagged ... (99.31% precision)" | The draft called 99.31% "accurate" and later wrote "accuracy drops" for 62.00%. These are precision figures; accuracy is a different metric in our outputs. |
+| 2 | Changed "accuracy drops" to plain wording about how often a flag is right and how many highly profitable movies are found | Same reason: keeps the metric names consistent with the README, executive summary and deck. |
+| 3 | Added "which is also only known after release" after "Removing popularity as well" | Popularity is measured after release, so the 48.41% version is the one closest to what is known before release. The draft left this out. |
+| 4 | Added "(compared with Action)" and "(compared with Fall)" after the genre and season findings | Our odds ratios are relative to those baselines. Without them the claim is unclear. |
+| 5 | Added the last sentence: for unreleased projects only the version without revenue and popularity applies, so its flags are a shortlist | The recommendation in our findings includes this limit, and the draft dropped it. It matches the headline and executive summary. |
+| 6 | Corrected the "NUMBERS USED" line to the eight numbers that appear in the paragraph | ChatGPT listed 7 and ten odds ratios (6.02, 2.82, 2.38, 1.50, 1.26, 1.38, 1.31, 1.16, 0.57, 1.04) that are not written in the paragraph. |
+
+---
+
+## 4. Verification Checklist
+
+Completed by the reviewer before the text is used:
+
+- [x ] Every number in the "NUMBERS USED" line matches the Python output exactly (files: `outputs/movies_statsmodels_coefficients.csv`, `outputs/movies_model_comparison.csv`, `outputs/movies_model_metrics.csv`; notebook test-set cell for 769, 41%, 288 of 290)
+- [ x] No number appears in the draft that is not in our output
+- [ x] No causal language ("causes", "guarantees", "will make")
+- [x ] Characteristics described as meaningful match the ones with p < 0.05 in the without-revenue table (popularity, budget, runtime, Animation, Comedy, Horror, Spring, Summer, Winter)
+- [x ] The paragraph contains only our findings and recommendation; the AI added no conclusions of its own
+- [x ] The 99.31% result is described with its revenue caveat wherever it appears
+
+---
+
+## 5. Other AI use on this project (disclosure)
+
+The professor confirmed on 2026-11-30 that the AI disclosure may be kept in this folder alongside the executive summary prompt. Sections 1 to 4 above record the one AI step that produces deliverable text. This section lists all other AI use.
+
+| Tool | Used by | Used for |
+|---|---|---|---|
+| ChatGPT | Meagan | Rubric check: compared the GitHub repository with the Stage 2 rubric
+| ChatGPT | Joe | Notebook modeling assistance (logistic regression, cross-validation, statsmodels). The team ran the code and checked every number against the outputs. 
+| ChatGPT | Julia | Help connecting Python to the SQL queries 
+
+### 5a. Rubric check (ChatGPT), recorded as it was sent and received
+
+**Prompt**
+
+> Can you compare our github(instserted the link) link to the rubric for stage 2? Please do not provide answers.
+
+**Response (unedited)**
+
+```text
 Grading Criteria
 
 Reproducibility: 30%
@@ -241,13 +300,8 @@ Final Evaluation
 Identify which requirements are met, need improvement, are missing, or require further verification. Provide an estimated grade using the rubric's assigned weights and a prioritized checklist of any necessary improvements before submission. Do not assume requirements are satisfied if they cannot be verified.
 ```
 
----
+**What the team did with it (notes as written)**
 
-## 3. Our Edits
-
-**Final version used in the deliverable:**
-
-> TODO:
 >   - Repository Structure and Reproducibility: I double checked that all the files and folders were present and pinned as needed. Checked the random seed and relative file.
 >   - ReadMe: Corrected the missing information to match what was discovered in the notebook. Add the row counts. Add instructions for the analysis, locations for the results and outputs.
 >   - SQL Queries: Corrected the few lines I was unsure about and ensured the row counts remained consitent.
@@ -255,22 +309,3 @@ Identify which requirements are met, need improvement, are missing, or require f
 >   - AI Component: Added this and put summaries to what was adjusted.
 >   - Git History: We all contributed and assisted each other throughout this project, mainly through ideas discussions, and much much inspection of the written text to ensure everything flowed. 
 
-**What we changed and why:**
-
-| # | Change | Reason |
-|---|---|---|
-| 1 | TODO | TODO |
-| 2 | TODO | TODO |
-
----
-
-## 4. Verification Checklist
-
-Completed by the reviewer before the text is used:
-
-- [ ] Every number in the "NUMBERS USED" line matches the Python output exactly (files: `outputs/movies_statsmodels_coefficients.csv`, `outputs/movies_model_comparison.csv`, `outputs/movies_model_metrics.csv`; notebook test-set cell for 769, 41%, 288 of 290)
-- [ ] No number appears in the draft that is not in our output
-- [ ] No causal language ("causes", "guarantees", "will make")
-- [ ] Characteristics described as meaningful match the ones with p < 0.05 in the without-revenue table (popularity, budget, runtime, Animation, Comedy, Horror, Spring, Summer, Winter)
-- [ ] The paragraph contains only our findings and recommendation; the AI added no conclusions of its own
-- [ ] The 99.31% result is described with its revenue caveat wherever it appears
